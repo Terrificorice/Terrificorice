@@ -13,13 +13,27 @@
   
   ```
   She/her
+  
+
+
   Lesbian
+  
   Dni homophobes, nazis, racists, darkshippers, under 15
+  
   Not sure if you noticed, but I really love Brusha!
+  
   Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
+  
   I go by Metal under most social medias, or something involving Metal
+  
+
+
   Terrificorice is just my CRK kingdom name!(friend me on Dark Cacao buddy)
+  
   Favorite song is Hymn for a scarecrow by Tally Hall
+  
+
+
   Favorite show is murder drones
  ```
  </details>
