@@ -26,7 +26,7 @@
 
 thank you, Pony Town Hall of Media!!
 
-<img src=[“https://i.postimg.cc/sD6TPyVM/IMG-8957.jpg](https://cdn.photo2url.com/uploads/2026/12/41ea384b-c063-49a4-baf0-48bed0a72fbb.jpg)” width=100%>
+<img src=https://cdn.photo2url.com/uploads/2026/12/41ea384b-c063-49a4-baf0-48bed0a72fbb.jpg” width=100%>
 
  
 
