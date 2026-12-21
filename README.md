@@ -26,7 +26,7 @@
 
 thank you, Pony Town Hall of Media!!
 
-<img src=https://github.com/Terrificorice/Terrificorice/blob/main/pthalloffame.webp?raw=true” width=100%>
+<img src=[https://github.com/Terrificorice/Terrificorice/blob/main/pthalloffame.webp?raw=true](https://github.com/Terrificorice/Terrificorice/blob/main/pthalloffame.webp?raw=true)” width=100%>
 
  
 
