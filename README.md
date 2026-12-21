@@ -1,16 +1,29 @@
-## Hi there 👋
+<img src="https://cdn.photo2url.com/uploads/2026/12/2d319a78-3fe0-43b6-a054-c759060fa033.jpg" width="100%">
 
-<!--
-**Terrificorice/Terrificorice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=Brushacutie&label=Brushas:&color=8A2BE2)
 
-Here are some ideas to get you started:
+<img src="./text.svg?" width="100%">
+<img src="./text2.svg?v=2" width=100%>
+<img src="https://cdn.photo2url.com/uploads/2026/12/3725bb07-fe37-4220-9f10-6de751951cb5.png" width="100%">
+<details>
+<summary>
+  <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&pause=1000&color=A936E3DE&repeat=false&width=150&height=35&vCenter=true&lines=About+me!" alt="About me!">
+</summary>
+  <br>
+  
+  ```
+  She/her
+  Lesbian
+  Dni homophobes, nazis, racists, darkshippers, under 15
+  Not sure if you noticed, but I really love Brusha!
+  Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
+  I go by Metal under most social medias, or something involving Metal
+  Terrificorice is just my CRK kingdom name!(friend me on Dark Cacao buddy)
+  Favorite song is Hymn for a scarecrow by Tally Hall
+  Favorite show is murder drones
+ ```
+ </details>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31aiaj6qj7xkzln6xmuh3qgo232q&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31aiaj6qj7xkzln6xmuh3qgo232q&redirect=true)
+  
+<img src="https://cdn.photo2url.com/uploads/2026/12/2d319a78-3fe0-43b6-a054-c759060fa033.jpg" width="100%">
