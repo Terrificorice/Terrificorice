@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="40" viewBox="0 0 850 40">
+  <style>
+    @keyframes drawLoop {
+      0% { stroke-dashoffset: 500; }
+      50% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 500; }
+    }
+    text {
+      stroke-dasharray: 500;
+      stroke-dashoffset: 0;
+      animation: drawLoop 6s ease-in-out infinite;
+    }
+  </style>
+  <text x="45%" y="40%" text-anchor="middle" dominant-baseline="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="3" paint-order="stroke fill">I fell in your arms, when I should have run.</text>
+</svg>
