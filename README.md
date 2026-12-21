@@ -13,9 +13,6 @@
   
   ```
   She/her
-  
-
-
   Lesbian
   Dni homophobes, nazis, racists, darkshippers, under 15
   Not sure if you noticed, but I really love Brusha!
