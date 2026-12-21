@@ -15,7 +15,7 @@
   She/her
   Lesbian
   Dni homophobes, nazis, racists, darkshippers, under 15
-  Not sure if you noticed, but I really love Brusha!
+  Not sure if you noticed, but I really love Brusha! I relate to her a lot and she’s special to me <3
   Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
   I go by Metal under most social medias, or something involving Metal
   Terrificorice is just my CRK kingdom name!(friend me on Dark Cacao buddy)
