@@ -28,6 +28,7 @@
 <details>
   <summary>
 <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&weight=500&duration=2&pause=1000&color=A936E3DE&repeat=false&width=435&lines=Things+that+make+me+laugh" alt="Typing SVG" />
+    
 <img src=“https://cdn.photo2url.com/uploads/2026/12/3d87684a-da3e-4419-846f-00c9aebba3da.png” width=“100%”>
   </summary>
 <br>
