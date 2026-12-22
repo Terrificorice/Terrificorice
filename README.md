@@ -32,7 +32,7 @@
 <br>
 <img src="https://cdn.photo2url.com/uploads/2026/12/289c098f-108e-4892-bd5e-1150ab67a102.png" width="100%">
 <br>
-<img src=INANOTHERGAME.webp” width=“100%”>
+<img src="INANOTHERGAME.webp” width=“100%”>
 </details>
 
 thank you, Pony Town Hall of Media!!
