@@ -24,6 +24,8 @@
  ```
  </details>
 
+<img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&pause=1000&color=A936E3DE&repeat=false&width=150&height=35&vCenter=true&lines=Things+that+made+me+laugh" alt="Things that made me laugh">
+
 thank you, Pony Town Hall of Media!!
 
 ![https://github.com/Terrificorice/Terrificorice/blob/main/pthalloffame.webp?raw=true](https://github.com/Terrificorice/Terrificorice/blob/main/pthalloffame.webp?raw=true) 
