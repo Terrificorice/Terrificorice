@@ -24,6 +24,7 @@
  ```
  </details>
 
+
 <details>
   <summary>
 <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&weight=500&duration=2&pause=1000&color=A936E3DE&repeat=false&width=435&lines=Things+that+make+me+laugh" alt="Typing SVG" />
